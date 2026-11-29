@@ -5,7 +5,7 @@ Kannur, Kerala, India
 
 I build things for the web and create visuals for screens. My work sits somewhere between code, design, and storytelling.
 
-[Portfolio](https://sharonmathew023-blip.github.io/SHARON2004/) · [Instagram](https://www.instagram.com/psy_tranceholic/) · [Email](mailto:sharonmathew023@gmail.com)
+[Portfolio](https://sharonmathew023-blip.github.io/SHARON2004/) · [Instagram](https://www.instagram.com/psy_tranceholic/) · [GitHub](https://github.com/sharonmathew023-blip)
 
 ---
 
