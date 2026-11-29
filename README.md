@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://ghchart.rshah.org/c8ff3d/sharonmathew023-blip" width="100%" alt="GitHub contribution chart" />
+<img src="./info-card.svg" width="100%" alt="Sharon Mathew profile card">
 
-<img src="./info-card.svg" width="100%" alt="Profile information" />
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-c8ff3d?style=for-the-badge&logo=google-chrome&logoColor=black)](https://sharonmathew023-blip.github.io/SHARON2004/)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-@PSY_TRANれてCEHOLIC-c8ff3d?style=for-the-badge&logo=instagram&logoColor=black)](https://www.instagram.com/psy_tranceholic/)
-[![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-c8ff3d?style=for-the-badge&logo=github&logoColor=black)](https://github.com/sharonmathew023-blip)
+<p>
+  <a href="https://sharonmathew023-blip.github.io/SHARON2004/"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=flat" alt="Portfolio"></a>
+  <a href="https://www.instagram.com/psy_tranceholic/"><img src="https://img.shields.io/badge/Instagram-Connect-111111?style=flat" alt="Instagram"></a>
+  <a href="https://github.com/sharonmathew023-blip"><img src="https://img.shields.io/badge/GitHub-Follow-111111?style=flat" alt="GitHub"></a>
+</p>
 
 **Code · Create · Edit · Learn**
 
@@ -14,35 +14,35 @@
 
 ## About
 
-I'm **Sharon Mathew**, a student and creative from Kannur, Kerala, India. I build browser-based projects, experiment with AI tools, edit videos, and create visual designs.
+I'm **Sharon Mathew**, a student and creative from Kannur, Kerala, India.
 
-I like learning by making things and improving them through real projects.
+I build browser-based projects, explore AI tools, edit videos, and create visual designs. I enjoy learning by making things and improving them through real projects.
 
-## What I work on
+## What I do
 
-- **Web development:** interactive websites and browser-based applications.
-- **AI projects:** chat interfaces, integrations, and practical AI workflows.
-- **Video editing:** editing, pacing, and colour work.
-- **Graphic design:** layouts and visual experiments.
+- **Web development** — Interactive websites and browser-based applications
+- **AI projects** — Chat interfaces, integrations, and practical AI workflows
+- **Video editing** — Editing, pacing, and colour work
+- **Graphic design** — Layouts and visual experiments
 
-## Featured projects
+## Selected projects
 
-| Project | What it is |
+| Project | Description |
 | --- | --- |
-| [ULTRON](https://github.com/sharonmathew023-blip/ultron) · [Live app](https://sharonmathew023-blip.github.io/ultron/) | Browser-based AI workspace with a Cloudflare Worker backend and skill engine. |
-| [SHARON2004](https://github.com/sharonmathew023-blip/SHARON2004) · [Portfolio](https://sharonmathew023-blip.github.io/SHARON2004/) | My creative portfolio for video editing, colour grading, and graphic design. |
-| [DEAD ZONE: OUTBREAK 3D](https://github.com/sharonmathew023-blip/Game) | Browser-based 3D zombie survival FPS prototype built with Three.js. |
-| [Pani Indo](https://github.com/sharonmathew023-blip/pani-indo) | Malayalam-first local work discovery concept for Kerala. |
-| [Echora Messenger](https://github.com/sharonmathew023-blip/echora-messenger) | Lightweight real-time messaging prototype built with Supabase. |
-| [Valentine's Day Page](https://github.com/sharonmathew023-blip/valentine) · [Live page](https://sharonmathew023-blip.github.io/valentine/) | Small interactive single-page web experiment. |
+| [ULTRON](https://github.com/sharonmathew023-blip/ultron) · [Live](https://sharonmathew023-blip.github.io/ultron/) | AI workspace with a Cloudflare Worker backend and custom skill engine |
+| [SHARON2004](https://github.com/sharonmathew023-blip/SHARON2004) · [Portfolio](https://sharonmathew023-blip.github.io/SHARON2004/) | Creative portfolio for video editing and graphic design |
+| [DEAD ZONE: OUTBREAK 3D](https://github.com/sharonmathew023-blip/Game) | Browser-based 3D zombie survival FPS prototype |
+| [Pani Indo](https://github.com/sharonmathew023-blip/pani-indo) | Malayalam-first local work discovery concept |
+| [Echora Messenger](https://github.com/sharonmathew023-blip/echora-messenger) | Lightweight real-time messaging prototype |
+| [Valentine](https://github.com/sharonmathew023-blip/valentine) · [Live](https://sharonmathew023-blip.github.io/valentine/) | Interactive single-page web experiment |
 
-## Tools and technologies
+## Tools & technologies
 
-`HTML` · `CSS` · `JavaScript` · `Three.js` · `Supabase` · `Cloudflare Workers` · `Git` · `GitHub`
+HTML · CSS · JavaScript · Three.js · Supabase · Cloudflare Workers · Git · GitHub
 
 ## Currently learning
 
-Professional Diploma in AI Integrated Digital Marketing, along with practical web development, Photoshop, and creative workflows.
+Professional Diploma in AI Integrated Digital Marketing, alongside web development, Photoshop, and creative workflows.
 
 ## Connect
 
@@ -52,6 +52,4 @@ Professional Diploma in AI Integrated Digital Marketing, along with practical we
 
 ---
 
-<div align="center">
-  <sub>This profile is a snapshot of projects, experiments, and things I'm learning. Updated as the work evolves.</sub>
-</div>
+<p align="center"><sub>Projects, experiments, and things I'm learning. Updated as I build.</sub></p>
