@@ -1,69 +1,78 @@
 <div align="center">
 
-# Sharon Mathew
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0d1117&text=SHARON%20MATHEW&fontColor=c9ff42&fontSize=42&fontAlignY=44&desc=CREATIVE%20DEVELOPER%20%2F%20VISUAL%20ARTIST&descAlignY=68&descSize=13" width="100%" alt="Sharon Mathew futuristic profile banner">
 
-**Creative Developer · Video Editor · Graphic Designer**
+<br>
 
-Kannur, Kerala, India
+<a href="https://sharonmathew023-blip.github.io/SHARON2004/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-c9ff42?style=for-the-badge&labelColor=0d1117" alt="Portfolio"></a>
+<a href="https://www.instagram.com/psy_tranceholic/"><img src="https://img.shields.io/badge/INSTAGRAM-CONNECT-c9ff42?style=for-the-badge&labelColor=0d1117" alt="Instagram"></a>
+<a href="https://github.com/sharonmathew023-blip"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-c9ff42?style=for-the-badge&labelColor=0d1117" alt="GitHub"></a>
 
-[Portfolio](https://sharonmathew023-blip.github.io/SHARON2004/) · [Instagram](https://www.instagram.com/psy_tranceholic/) · [GitHub](https://github.com/sharonmathew023-blip)
+<sub>KERALA, INDIA &nbsp; // &nbsp; DESIGN × CODE × STORY</sub>
 
 </div>
 
 ---
 
-## About
+## <code>01 / PROFILE</code>
 
-I build web projects and create visuals for screens. I enjoy combining code, design, and storytelling to turn ideas into useful or entertaining experiences.
+I build web experiences and create visuals for screens. My work blends **development, graphic design, and video editing** with a focus on atmosphere, interaction, and detail.
 
-## Featured projects
+## <code>02 / FEATURED SYSTEMS</code>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
+<img src="https://img.shields.io/badge/PROJECT_01-AI_SYSTEM-c9ff42?style=flat&labelColor=0d1117" alt="AI system project">
+
 ### [ULTRON](https://github.com/sharonmathew023-blip/ultron)
 
-An AI assistant project with model routing, a custom skill engine, and a lightweight web interface.
+AI assistant with model routing, a custom skill engine, and a lightweight interface.
 
-[Live app ↗](https://sharonmathew023-blip.github.io/ultron/)
+<a href="https://sharonmathew023-blip.github.io/ultron/"><strong>ACCESS LIVE ↗</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
+<img src="https://img.shields.io/badge/PROJECT_02-PERSONAL_ARCHIVE-c9ff42?style=flat&labelColor=0d1117" alt="Portfolio project">
+
 ### [SHARON2004](https://github.com/sharonmathew023-blip/SHARON2004)
 
-My portfolio featuring selected web, graphic design, and video editing work.
+A curated portfolio of web, graphic design, and video editing work.
 
-[View portfolio ↗](https://sharonmathew023-blip.github.io/SHARON2004/)
+<a href="https://sharonmathew023-blip.github.io/SHARON2004/"><strong>OPEN PORTFOLIO ↗</strong></a>
 
 </td>
 </tr>
 </table>
 
-## More projects
+## <code>03 / EXPERIMENTS</code>
 
-| Project | About |
-|:--|:--|
-| [DEAD ZONE: OUTBREAK 3D](https://github.com/sharonmathew023-blip/Game) | Browser-based 3D survival FPS prototype |
-| [Pani Indo](https://github.com/sharonmathew023-blip/pani-indo) | Malayalam-first local work discovery concept |
-| [Echora Messenger](https://github.com/sharonmathew023-blip/echora-messenger) | Real-time messaging prototype |
-| [Valentine](https://github.com/sharonmathew023-blip/valentine) | Interactive web experiment · [Live](https://sharonmathew023-blip.github.io/valentine/) |
+| ID | Project | Signal |
+|:--|:--|:--|
+| 03 | [DEAD ZONE: OUTBREAK 3D](https://github.com/sharonmathew023-blip/Game) | Browser-based 3D survival FPS |
+| 04 | [Pani Indo](https://github.com/sharonmathew023-blip/pani-indo) | Malayalam-first local work discovery |
+| 05 | [Echora Messenger](https://github.com/sharonmathew023-blip/echora-messenger) | Real-time messaging prototype |
+| 06 | [Valentine](https://github.com/sharonmathew023-blip/valentine) | Interactive web experiment · [Live ↗](https://sharonmathew023-blip.github.io/valentine/) |
 
-## Skills & tools
+## <code>04 / TOOLCHAIN</code>
 
-**Development**  
+**DEVELOPMENT**  
 HTML · CSS · JavaScript · Three.js · Supabase · Cloudflare Workers · Git
 
-**Creative**  
+**CREATIVE**  
 Video editing · Graphic design · Lightroom · Alight Motion · Photoshop
 
-## Currently learning
+## <code>05 / CURRENTLY LOADING</code>
 
-Professional Diploma in AI Integrated Digital Marketing, alongside web development and creative production.
+Professional Diploma in AI Integrated Digital Marketing  
+Web development · Visual design · Creative production
 
 ---
 
 <div align="center">
-<sub>Building things, learning as I go.</sub>
+
+<sub><code>BUILD / BREAK / LEARN / REPEAT</code></sub>
+
 </div>
