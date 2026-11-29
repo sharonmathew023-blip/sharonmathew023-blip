@@ -55,6 +55,7 @@ A curated portfolio of web, graphic design, and video editing work.
 | 04 | [Pani Indo](https://github.com/sharonmathew023-blip/pani-indo) | Malayalam-first local work discovery |
 | 05 | [Echora Messenger](https://github.com/sharonmathew023-blip/echora-messenger) | Real-time messaging prototype |
 | 06 | [Valentine](https://github.com/sharonmathew023-blip/valentine) | Interactive web experiment · [Live ↗](https://sharonmathew023-blip.github.io/valentine/) |
+| 07 | [Living ASCII Portrait](https://github.com/mishratanya2311/Living-ASCII-Portrait) | Animated ASCII portrait experiment · [Source ↗](https://github.com/mishratanya2311/Living-ASCII-Portrait) |
 
 ## 04 / Toolchain
 
